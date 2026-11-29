@@ -1,6 +1,54 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Santarém tem 172 casos de intoxicação por fumaça e decreta emergência"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Enade: universitários de 18 áreas da graduação fazem prova nesta tarde"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mega-Sena acumula, e próximo prêmio será de R$ 88 milhões"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula diz que continuará a investir em educação no quarto mandato"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Recordar TV festeja os 79 anos da sambista Alcione neste domingo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula participa de corrida do MEC em Brasília"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Entenda as mudanças no rotativo do cartão de crédito"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Rádio Nacional transmite Coritiba x Flamengo pelo Brasileirão"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Palmeiras conquista pela quarta vez a Libertadores da América"
     },
     {
@@ -17,10 +65,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Linha 17-Ouro do Metrô de São Paulo volta a operar após falha"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso"
     },
     {
@@ -33,50 +77,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Decoração de Natal da cidade de São Paulo é alvo de críticas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Conceição Evaristo 80 anos: escrita literária como grito de liberdade"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Enade 2026: concluintes devem preencher questionário antes das provas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TV Brasil acompanha Corinthians x Atlético-MG pela Copinha F Petrobras"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Interdição fraudulenta de idoso pode levar à perda de herança"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Rádio Nacional transmite Palmeiras e Estudiantes de La Plata"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "PM do Rio ocupa comunidades de Jacarepaguá por tempo indeterminado"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Distribuidoras de energia oferecem descontos para renegociar dívidas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Com bandeira tarifária verde, energia não terá custo extra em dezembro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Vendas do Tesouro Direto registram melhor outubro da história"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil quer aproximar Mercosul de mercados do Caribe e América Central"
     }
 ];
