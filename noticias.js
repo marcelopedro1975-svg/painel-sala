@@ -1,11 +1,23 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Palmeiras conquista pela quarta vez a Libertadores da América"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta"
     },
     {
         fonte: "Agência Brasil",
         titulo: "“Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Linha 17-Ouro do Metrô de São Paulo volta a operar após falha"
     },
     {
         fonte: "Agência Brasil",
@@ -29,23 +41,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Enade 2026: concluintes devem preencher questionário antes das provas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Festival Arpoarte valoriza trabalho de artesãos do Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Rádio MEC apresenta novo álbum do compositor Pedro Eleftheriou"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Desafio das mudanças climáticas mobiliza setor do turismo de natureza"
     },
     {
         fonte: "Agência Brasil",
@@ -78,5 +74,9 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Vendas do Tesouro Direto registram melhor outubro da história"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasil quer aproximar Mercosul de mercados do Caribe e América Central"
     }
 ];
