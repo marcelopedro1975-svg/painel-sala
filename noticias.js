@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Direita espanhola vence eleições e pode governar com extrema-direita"
+        titulo: "Venda de ingressos da Copa do Mundo Feminina começa nesta terça-feira"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Matias Barbosa (MG) decreta situação de emergência e suspende aulas"
+        titulo: "Ministério Público abre investigação sobre decoração de Natal em SP"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão"
+        titulo: "Dino segue Moraes e vota por manter passaportes de Flávio suspensos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão"
+        titulo: "Atlas explica cadeia de exclusões que perpetuou desigualdade racial"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Emissário Submarino de Ipanema é revitalizado após mais de 50 anos"
+        titulo: "Dívida Pública sobe 1,25% em outubro e chega a R$ 9,5 trilhões"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Pluxee cancela cartões virtuais após incidente de segurança"
+        titulo: "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Tragédia aérea da Chapecoense faz dez anos: \"Pra sempre lembrados\""
+        titulo: "Governo cria grupo para coordenar posse presidencial de 2027"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Tempestade coloca Juiz de Fora (MG) em alerta máximo"
+        titulo: "Inflação vai apurar preço de vacina, acessório de celular e energético"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Ministério da Segurança é chance de fazer direito, diz especialista"
+        titulo: "MPE pede desaprovação de contas de campanha de Michelle Bolsonaro"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "PF prende investigado em 11ª fase da Operação Compliance Zero"
+        titulo: "Mais de 9 milhões de estudantes negros estão em escolas sem saneamento"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Seleção feminina valoriza empate com Japão no 50º jogo de Arthur Elias"
+        titulo: "Alison dos Santos é eleito Atleta do Ano pela federação de atletismo"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Enade: universitários de 18 áreas da graduação fazem prova nesta tarde"
+        titulo: "Corte de apelação de Paris mantém condenação de Sarkozy"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco"
+        titulo: "Fies convoca lista de espera para vagas remanescentes até esta segunda"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026"
+        titulo: "Dino dá cinco dias para governo reforçar combate a queimadas no Pará"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Lula diz que continuará a investir em educação no quarto mandato"
+        titulo: "Deputada pagará R$ 100 mil para encerrar ação sobre assédio eleitoral"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Lula participa de corrida do MEC em Brasília"
+        titulo: "Lula parabeniza Alberto Nuñez Feijóo após vitória da direita espanhola"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Entenda as mudanças no rotativo do cartão de crédito"
+        titulo: "Lula lamenta morte de Eunício Oliveira: “Diálogo sempre respeitoso”"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Rádio Nacional transmite Coritiba x Flamengo pelo Brasileirão"
+        titulo: "Anvisa aprova primeira caneta de semaglutida sintética para emagrecer"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Palmeiras conquista pela quarta vez a Libertadores da América"
+        titulo: "Alerta de tsunami no Alasca é suspenso após forte terremoto"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza"
+        titulo: "Setor público tem superávit primário de R$ 49,1 bilhões em outubro"
     }
 ];
