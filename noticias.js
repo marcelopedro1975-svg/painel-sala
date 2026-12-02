@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira"
+        titulo: "Operação da PF investiga organização por fraudes com criptomoedas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Petrópolis teve em novembro volume de chuva 90% superior ao esperado"
+        titulo: "Mega-Sena acumula para R$ 96 milhões; confira os números sorteados"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Comitiva de ministros vai ao Pará reforçar combate a incêndios"
+        titulo: "Povos indígenas cobram medidas contra queimadas em Santarém"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Governo autoriza prorrogação de contratos temporários de brigadistas"
+        titulo: "Força-tarefa da Interpol vai atuar nos 12 países da América do Sul"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Fachin defende responsabilidade no debate sobre salário de ministros"
+        titulo: "Fundo Amazônia anuncia R$ 94 mi para combate a incêndios florestais"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Lucas Pinheiro fatura mais uma etapa da Copa do Mundo de esqui alpino"
+        titulo: "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Alckmin vai comandar o Ministério da Segurança Pública"
+        titulo: "Chacina em Natal pode estar ligada a guerra entre facções criminosas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro"
+        titulo: "Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Lula entrega títulos de domínio a 17 comunidades quilombolas"
+        titulo: "Copa Feminina 2027 tem 450 mil ingressos vendidos no primeiro dia"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Helicóptero do Samu cai em Rolândia, no Paraná, e deixa três feridos"
+        titulo: "Queimadas: Amazônia tem o pior mês de novembro em 22 anos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "OPMbr 2026 premiará professores de Matemática com viagem a Xangai"
+        titulo: "Sinal 5G supera meta e alcança mais de 160 milhões de brasileiros"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Venda de ingressos da Copa do Mundo Feminina começa nesta terça-feira"
+        titulo: "Trabuco defende parceria entre poderes na condução da economia do país"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Ministério Público abre investigação sobre decoração de Natal em SP"
+        titulo: "Gonet pede à PF complemento de relatórios sobre ministros e Master"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dino segue Moraes e vota por manter passaportes de Flávio suspensos"
+        titulo: "Brasil derrota México e assegura vaga no Mundial de Basquete de 2027"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dívida Pública sobe 1,25% em outubro e chega a R$ 9,5 trilhões"
+        titulo: "Entenda como o leilão de baterias pode beneficiar a energia renovável"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro"
+        titulo: "Dino cobra que governos punam responsáveis por incêndios florestais"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Governo cria grupo para coordenar posse presidencial de 2027"
+        titulo: "Taxa de aids cai na maioria dos estados brasileiros"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Inflação vai apurar preço de vacina, acessório de celular e energético"
+        titulo: "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "MPE pede desaprovação de contas de campanha de Michelle Bolsonaro"
+        titulo: "BRB confirma acordo de confidencialidade com a Caixa"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Mais de 9 milhões de estudantes negros estão em escolas sem saneamento"
+        titulo: "Lula vai ao velório do ex-presidente do Senado Eunício Oliveira"
     }
 ];
