@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Operação da PF investiga organização por fraudes com criptomoedas"
+        titulo: "Veja quem tem direito ao décimo terceiro salário"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Mega-Sena acumula para R$ 96 milhões; confira os números sorteados"
+        titulo: "Armadilha identifica 30 mil ataques hackers a “falsa” Itaipu em 24h"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Povos indígenas cobram medidas contra queimadas em Santarém"
+        titulo: "Mega-Sena sorteia prêmio de R$ 96 milhões nesta quinta-feira"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Força-tarefa da Interpol vai atuar nos 12 países da América do Sul"
+        titulo: "Defesa Civil do Rio monitora municípios atingidos por temporal"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Fundo Amazônia anuncia R$ 94 mi para combate a incêndios florestais"
+        titulo: "Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%"
+        titulo: "Maior vencedora, Rebeca Andrade é penta no Prêmio Brasil Olímpico"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Chacina em Natal pode estar ligada a guerra entre facções criminosas"
+        titulo: "PEC da reparação é prioridade da bancada negra em 2027"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas"
+        titulo: "Saque-aniversário FGTS 2027: veja calendário completo e valores"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Copa Feminina 2027 tem 450 mil ingressos vendidos no primeiro dia"
+        titulo: "Brasil e França anunciam parceria contra tráfico de pessoas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Queimadas: Amazônia tem o pior mês de novembro em 22 anos"
+        titulo: "Novo parecer do PL das big techs limita alcance de fiscalização"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Sinal 5G supera meta e alcança mais de 160 milhões de brasileiros"
+        titulo: "RJ: vereador e policiais são presos por envolvimento com milícia"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Trabuco defende parceria entre poderes na condução da economia do país"
+        titulo: "Vacinação contra HPV é ampliada para maiores de 45 com HIV"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Gonet pede à PF complemento de relatórios sobre ministros e Master"
+        titulo: "Bicampeão mundial pelo São Paulo, Palhinha morre em acidente de carro"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Brasil derrota México e assegura vaga no Mundial de Basquete de 2027"
+        titulo: "Relator apresenta parecer por redução da maioridade penal para 16 anos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Entenda como o leilão de baterias pode beneficiar a energia renovável"
+        titulo: "Durigan dividirá com Trabuco decisões sobre nova PEC fiscal"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dino cobra que governos punam responsáveis por incêndios florestais"
+        titulo: "Lula envia ao Congresso PL sobre empresas ligadas a facções criminosas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Taxa de aids cai na maioria dos estados brasileiros"
+        titulo: "Fazenda mantém previsão de PIB em 1,9%, mas vê risco de queda"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia"
+        titulo: "Erros de boa-fé na reforma tributária não terão multa, diz Receita"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "BRB confirma acordo de confidencialidade com a Caixa"
+        titulo: "IA: riscos ligados à privacidade lideram preocupações de brasileiros"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Lula vai ao velório do ex-presidente do Senado Eunício Oliveira"
+        titulo: "Dino autoriza e PF prende dois acusados por desvios na Saúde gaúcha"
     }
 ];
