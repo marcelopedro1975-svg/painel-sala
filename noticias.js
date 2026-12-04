@@ -1,27 +1,55 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados"
+        titulo: "Entidades veem risco à democracia em julgamento da Lei da Dosimetria"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Professor André Aires, espancado no Rio, deixa a CTI após 18 dias"
+        titulo: "IBGE: pobreza atinge menor valor da série histórica"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "PR: Cimi denuncia violência policial contra indígenas em reintegração"
+        titulo: "Estudo mostra avanços da influência do crime organizado na Amazônia"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Governo cita desafios, mas vê conquistas para pessoas com deficiência"
+        titulo: "Nível de ocupação de idosos cresce e é o mais alto da série histórica"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor"
+        titulo: "Em dez anos, população do país se tornou mais feminina, urbana e idosa"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Incêndio de grandes proporções destrói supermercado em Belo Horizonte"
+        titulo: "SP: MP faz operações contra lavagem de dinheiro e empresas de fachada"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Frente fria favorece chuvas intensas no Centro-Oeste e Sudeste do país"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "TV Brasil transmite Ferroviária x São Paulo pela Copinha F Petrobras"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Enamed 2026: resultados individuais serão divulgados nesta sexta"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Professores fazem ato em Brasília contra redução de disciplinas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Homem é condenado a 37 anos de prisão no Rio por crime de feminicídio"
     },
     {
         fonte: "Agência Brasil",
@@ -50,33 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Câmara aprova projeto para regular concorrência em mercados digitais"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil bate Marrocos e enfrentará Itália nas quartas do Mundial Sub-17"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fachin manda PF complementar relatórios sobre ministros e Master"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Operação internacional ataca pirataria digital em 11 países"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Santarém tem nova UBS para fortalecer assistência em meio a queimadas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula embarca para Montevidéu nesta tarde para 69ª Cúpula do Mercosul"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Selo Alfabetização abre prazo para recurso contra nota preliminar"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "População pode opinar sobre plano de aeroportos para próximos 30 anos"
     }
 ];
