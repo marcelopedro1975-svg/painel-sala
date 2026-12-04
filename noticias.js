@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Rio de Janeiro registra segunda morte por mpox"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasil e Bolívia querem abrir rotas para escoamento de produção"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "B3 e Fazenda iniciam estudos para mercado regulado de carbono"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Planalto confirma Roger Waters na cerimônia de posse de Lula"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo do Rio compra mil fuzis israelenses para PM"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ministério das Mulheres lança guia contra misoginia nas redes sociais"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Balança comercial tem segundo maior superávit para meses de novembro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Resolução prevê etapas para criar Plano Nacional de Minerais Críticos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "São Paulo registra 1.871 casos de covid-19 desde o início do ano"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fim da escala 6x1: governo publica regras para jornadas especiais"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Entidades veem risco à democracia em julgamento da Lei da Dosimetria"
     },
     {
         fonte: "Agência Brasil",
         titulo: "IBGE: pobreza atinge menor valor da série histórica"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Estudo mostra avanços da influência do crime organizado na Amazônia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Nível de ocupação de idosos cresce e é o mais alto da série histórica"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Em dez anos, população do país se tornou mais feminina, urbana e idosa"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "SP: MP faz operações contra lavagem de dinheiro e empresas de fachada"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Frente fria favorece chuvas intensas no Centro-Oeste e Sudeste do país"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TV Brasil transmite Ferroviária x São Paulo pela Copinha F Petrobras"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Enamed 2026: resultados individuais serão divulgados nesta sexta"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Professores fazem ato em Brasília contra redução de disciplinas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Homem é condenado a 37 anos de prisão no Rio por crime de feminicídio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Políticas ampliam participação feminina e transformam instituições"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil conhece adversários no Mundial de vôlei masculino de 2027"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Câmara aprova projeto para regular concorrência em mercados digitais"
     }
 ];
