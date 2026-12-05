@@ -1,6 +1,18 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Governo amplia ações contra queimadas na Região Norte"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Vigilante é morto por PM após ser rendido por homem armado em SP"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile"
     },
     {
@@ -33,15 +45,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Planalto confirma Roger Waters na cerimônia de posse de Lula"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Governo do Rio compra mil fuzis israelenses para PM"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ministério das Mulheres lança guia contra misoginia nas redes sociais"
     },
     {
         fonte: "Agência Brasil",
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Entidades veem risco à democracia em julgamento da Lei da Dosimetria"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "IBGE: pobreza atinge menor valor da série histórica"
     }
 ];
