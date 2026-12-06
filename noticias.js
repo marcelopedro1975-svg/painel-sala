@@ -1,6 +1,10 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP"
     },
     {
@@ -37,14 +41,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Atlas mapeia manguezais do Pará e orienta preservação ambiental"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Edital oferece bolsas de até R$ 14 mil para pesquisadores da Caatinga"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Seguindo relator, Nunes Marques vota a favor da Lei da Dosimetria"
     },
     {
@@ -78,5 +74,9 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin"
     }
 ];
