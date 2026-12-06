@@ -1,6 +1,22 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "No Peru, Porto de Chancay conecta a região com mercado asiático"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Produtores de Rondônia defendem ferrovia para aumentar exportações"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Conheça os caminhos para a política climática, depois da COP31"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Jair Bolsonaro recebe alta após 16 dias internado em Brasília"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ"
     },
     {
@@ -33,10 +49,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos"
     },
     {
@@ -66,17 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "TV Brasil transmite Internacional x Vasco pela Copinha F Petrobras"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin"
     }
 ];
