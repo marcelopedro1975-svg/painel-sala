@@ -1,6 +1,58 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Governo discute neste domingo ações contra queimadas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Faixa infantil TV Brasil Animada terá conteúdos inéditos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "BB alcança resultado histórico em avaliação socioambiental"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Exército israelense mata líder da ala armada do Hamas em Gaza"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Final da Copa do Brasil em Brasília terá teste para ações antidrone"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "STF forma maioria a favor da Lei da Dosimetria"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Com foco na economia, Lula diz que fará deste o “melhor mandato”"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula diz que Brasil trabalha para zerar apostas on-line"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Sete municípios têm eleições suplementares neste domingo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Grêmio x Palmeiras: Rádio Nacional transmite final da Copa do Brasil"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Estudantes usam tecnologia para enfrentar problemas locais"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "No Peru, Porto de Chancay conecta a região com mercado asiático"
     },
     {
@@ -9,35 +61,11 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Conheça os caminhos para a política climática, depois da COP31"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Jair Bolsonaro recebe alta após 16 dias internado em Brasília"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ"
     },
     {
         fonte: "Agência Brasil",
         titulo: "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "STF: governo do Amazonas contesta responsabilidade por crise de fumaça"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Shows na Central do Brasil iniciam comemoração do Trem do Samba"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Santarém registra 434 casos de intoxicação por fumaça em 2026"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Arte de Mundano reivindica regularização da profissão de brigadista"
     },
     {
         fonte: "Agência Brasil",
@@ -50,33 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Seguindo relator, Nunes Marques vota a favor da Lei da Dosimetria"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Políticas integradas são fundamentais para formar gestores escolares"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Responsáveis por contratos de decoração de Natal em SP são afastados"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Berço da futura Transoceânica, Ilhéus já sente impactos do projeto"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TV Brasil transmite Internacional x Vasco pela Copinha F Petrobras"
     }
 ];
