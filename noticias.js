@@ -1,6 +1,34 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Mercado eleva previsão da inflação para 5,18% em 2026"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Uma em cada três localidades indígenas tem acesso à internet, diz IBGE"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anvisa suspende venda e distribuição de lotes de dois antibióticos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anvisa aprova duas novas canetas emagrecedoras"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Exposição no Rio revela cotidiano de quem mantém a Amazônia em pé"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ditadura: Caminhos da Reportagem mostra esforços para manter arquivos"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Fifa apresenta a mascote da Copa do Mundo Feminina de 2027 no Brasil"
     },
     {
@@ -10,14 +38,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Governo discute neste domingo ações contra queimadas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Faixa infantil TV Brasil Animada terá conteúdos inéditos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "BB alcança resultado histórico em avaliação socioambiental"
     },
     {
         fonte: "Agência Brasil",
@@ -58,25 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Estudantes usam tecnologia para enfrentar problemas locais"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "No Peru, Porto de Chancay conecta a região com mercado asiático"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Produtores de Rondônia defendem ferrovia para aumentar exportações"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Seleção feminina sofre virada do Japão em último compromisso do ano"
     }
 ];
