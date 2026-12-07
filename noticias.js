@@ -1,6 +1,14 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Fifa apresenta a mascote da Copa do Mundo Feminina de 2027 no Brasil"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Governo discute neste domingo ações contra queimadas"
     },
     {
@@ -70,13 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Seleção feminina sofre virada do Japão em último compromisso do ano"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes pede vista em julgamento sobre escolas cívico-militares em SP"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos"
     }
 ];
