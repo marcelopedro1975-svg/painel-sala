@@ -1,11 +1,71 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Mercado eleva previsão da inflação para 5,18% em 2026"
+        titulo: "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Uma em cada três localidades indígenas tem acesso à internet, diz IBGE"
+        titulo: "Pix bate recorde e supera 330 milhões de transações em um dia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Big techs concentram poder e ameaçam democracia, diz relatório"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Rio: Embratur repassará R$ 12 milhões para escolas do Grupo Especial"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Pacote fiscal prevê fundo para investimentos com economia de recursos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Força Nacional do SUS reforça atendimento a atingidos por incêndios"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Negros são maioria no serviço público, mas ainda ganham menos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Queimadas no Marajó: moradores denunciam omissão do poder público"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Trabuco defende ajustes contínuos e prevê dívida mais barata"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anvisa afasta diretor de gerência de fiscalização após denúncias"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Nova Indústria Brasil será política de Estado, diz ministro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Após 42 dias sem novos casos, Nigéria se declara livre do ebola"
     },
     {
         fonte: "Agência Brasil",
@@ -17,66 +77,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Exposição no Rio revela cotidiano de quem mantém a Amazônia em pé"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ditadura: Caminhos da Reportagem mostra esforços para manter arquivos"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Fifa apresenta a mascote da Copa do Mundo Feminina de 2027 no Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo discute neste domingo ações contra queimadas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Exército israelense mata líder da ala armada do Hamas em Gaza"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Final da Copa do Brasil em Brasília terá teste para ações antidrone"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "STF forma maioria a favor da Lei da Dosimetria"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Com foco na economia, Lula diz que fará deste o “melhor mandato”"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula diz que Brasil trabalha para zerar apostas on-line"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Sete municípios têm eleições suplementares neste domingo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Grêmio x Palmeiras: Rádio Nacional transmite final da Copa do Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Estudantes usam tecnologia para enfrentar problemas locais"
     }
 ];
