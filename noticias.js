@@ -1,7 +1,47 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio"
+        titulo: "Homem que ameaçava explodir veículo em Brasília se entrega à polícia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "SP: cientistas temem projeto que muda financiamento de instituções"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Defesa Civil de SP monitora prejuízos causados por chuvas e ventanias"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inmet publica aviso meteorológico de temporal para o Sul do país"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Comércio varia 0,1% em outubro e soma três meses de estabilidade"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasil emprega mais jovens inexperientes que países da América Latina"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Comissão pode votar parecer que reduz maioridade penal nesta terça"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "São Paulo sedia edição de 10 anos do Festival Revita Prates"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo amplia renegociação de dívida rural; entenda"
     },
     {
         fonte: "Agência Brasil",
@@ -10,10 +50,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Big techs concentram poder e ameaçam democracia, diz relatório"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Rio: Embratur repassará R$ 12 milhões para escolas do Grupo Especial"
     },
     {
         fonte: "Agência Brasil",
@@ -29,15 +65,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Negros são maioria no serviço público, mas ainda ganham menos"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Queimadas no Marajó: moradores denunciam omissão do poder público"
     },
     {
         fonte: "Agência Brasil",
@@ -45,38 +73,10 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Trabuco defende ajustes contínuos e prevê dívida mais barata"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Anvisa afasta diretor de gerência de fiscalização após denúncias"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Nova Indústria Brasil será política de Estado, diz ministro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Após 42 dias sem novos casos, Nigéria se declara livre do ebola"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anvisa suspende venda e distribuição de lotes de dois antibióticos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anvisa aprova duas novas canetas emagrecedoras"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fifa apresenta a mascote da Copa do Mundo Feminina de 2027 no Brasil"
     }
 ];
