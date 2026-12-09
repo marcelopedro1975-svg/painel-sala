@@ -1,11 +1,59 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs"
+        titulo: "Brenda Freitas e Cristian Ribera levam Prêmio Brasil Paralímpico 2026"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados"
+        titulo: "Morre primeira pessoa intoxicada por fumaça de queimadas em Santarém"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Sul e Sudeste concentram data centers no país, mostra pesquisa"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "AGU quer R$ 30 milhões de influenciadores que divulgaram bets"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "GCM e PM são proibidas de usar spray contra população de rua em SP"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Tempestade deixa mortos no Paraguai e capital sofre com apagões"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Prefeito de Rio Bonito (RJ) é assassinado a tiros"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Poupança tem maior retirada em novembro desde 1995"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dezembro é o mês preferido do brasileiro para se casar; veja o ranking"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Número de nascimentos cresce 3% em 2025; primeira alta após seis anos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Copom deve manter Selic em 13,75% na última reunião do ano"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs"
     },
     {
         fonte: "Agência Brasil",
@@ -21,62 +69,14 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Maioria das mulheres já sofreu assédio ou violência no trabalho"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Dólar sobe a R$ 5,72 com reação ao pacote fiscal"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Palmeiras estreia nesta sexta na Copa Intercontinenal contra o Toluca"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Contraventor Vinícius Drumond é executado em shopping no Rio"
+        titulo: "Palmeiras estreia nesta quarta na Copa Intercontinenal contra o Toluca"
     },
     {
         fonte: "Agência Brasil",
         titulo: "INSS divulga calendário de pagamentos para 2027"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Editora Globo faz demissões e anuncia encerramento do jornal Extra"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo do DF propõe federalização ou privatização do BRB"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Comissão aprova redução da maioridade penal para 16 anos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fifa confirma potes do sorteio da Copa Feminina de 2027 no Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "BNDES e Ipea firmam convênio para monitorar ações do Fundo Rio Doce"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Estudo indica que creatina não altera níveis de gordura no sangue"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Boulos defende orçamento participativo nacional a partir de 2027"
     }
 ];
