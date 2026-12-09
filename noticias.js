@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Homem que ameaçava explodir veículo em Brasília se entrega à polícia"
+        titulo: "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "SP: cientistas temem projeto que muda financiamento de instituções"
+        titulo: "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada"
+        titulo: "Entenda o que muda com a PEC que reduz a maioridade penal"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Defesa Civil de SP monitora prejuízos causados por chuvas e ventanias"
+        titulo: "Governo conclui Portal Único para simplificar comércio exterior"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Inmet publica aviso meteorológico de temporal para o Sul do país"
+        titulo: "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Comércio varia 0,1% em outubro e soma três meses de estabilidade"
+        titulo: "Maioria das mulheres já sofreu assédio ou violência no trabalho"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês"
+        titulo: "Dólar sobe a R$ 5,72 com reação ao pacote fiscal"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Brasil emprega mais jovens inexperientes que países da América Latina"
+        titulo: "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Comissão pode votar parecer que reduz maioridade penal nesta terça"
+        titulo: "Palmeiras estreia nesta sexta na Copa Intercontinenal contra o Toluca"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "São Paulo sedia edição de 10 anos do Festival Revita Prates"
+        titulo: "Contraventor Vinícius Drumond é executado em shopping no Rio"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Governo amplia renegociação de dívida rural; entenda"
+        titulo: "INSS divulga calendário de pagamentos para 2027"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Pix bate recorde e supera 330 milhões de transações em um dia"
+        titulo: "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Big techs concentram poder e ameaçam democracia, diz relatório"
+        titulo: "Editora Globo faz demissões e anuncia encerramento do jornal Extra"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal"
+        titulo: "Governo do DF propõe federalização ou privatização do BRB"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Pacote fiscal prevê fundo para investimentos com economia de recursos"
+        titulo: "Comissão aprova redução da maioridade penal para 16 anos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Força Nacional do SUS reforça atendimento a atingidos por incêndios"
+        titulo: "Fifa confirma potes do sorteio da Copa Feminina de 2027 no Brasil"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa"
+        titulo: "Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA"
+        titulo: "BNDES e Ipea firmam convênio para monitorar ações do Fundo Rio Doce"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Anvisa afasta diretor de gerência de fiscalização após denúncias"
+        titulo: "Estudo indica que creatina não altera níveis de gordura no sangue"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Após 42 dias sem novos casos, Nigéria se declara livre do ebola"
+        titulo: "Boulos defende orçamento participativo nacional a partir de 2027"
     }
 ];
