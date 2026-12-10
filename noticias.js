@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Brenda Freitas e Cristian Ribera levam Prêmio Brasil Paralímpico 2026"
+        titulo: "Câmara aprova projeto de pacote fiscal do governo"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Morre primeira pessoa intoxicada por fumaça de queimadas em Santarém"
+        titulo: "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Sul e Sudeste concentram data centers no país, mostra pesquisa"
+        titulo: "Aline Rocha leva medalha inédita para o país no Mundial do parabiatlo"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "AGU quer R$ 30 milhões de influenciadores que divulgaram bets"
+        titulo: "Inmet emite alerta vermelho para cinco estados por onda de calor"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "GCM e PM são proibidas de usar spray contra população de rua em SP"
+        titulo: "Reforma tributária: Senado aprova CBS de 10,5% para 2027"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Tempestade deixa mortos no Paraguai e capital sofre com apagões"
+        titulo: "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Prefeito de Rio Bonito (RJ) é assassinado a tiros"
+        titulo: "Governo reconhece mais oito cidades do Pará afetadas por desastres"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal"
+        titulo: "Gilberto Gil recebe da USP título de doutor honoris causa"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Poupança tem maior retirada em novembro desde 1995"
+        titulo: "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dezembro é o mês preferido do brasileiro para se casar; veja o ranking"
+        titulo: "Relator exclui taxação de alta renda do agro de pacote fiscal"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde"
+        titulo: "MEC anuncia mais 13,5 mil vagas para professor e técnico de federais"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Número de nascimentos cresce 3% em 2025; primeira alta após seis anos"
+        titulo: "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Copom deve manter Selic em 13,75% na última reunião do ano"
+        titulo: "Organizações apresentam 14 propostas para economia menos desigual"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs"
+        titulo: "Emprego na indústria cai 0,5% e atinge menor nível em dois anos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Entenda o que muda com a PEC que reduz a maioridade penal"
+        titulo: "México aposta em comunicação direta para ampliar participação popular"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Governo conclui Portal Único para simplificar comércio exterior"
+        titulo: "Palmeiras despacha Toluca e avança à semi da Copa Intercontinental"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio"
+        titulo: "Conflitos políticos em universidades quase triplicam em ano eleitoral"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dólar sobe a R$ 5,72 com reação ao pacote fiscal"
+        titulo: "Senado aprova proposta que torna feminicídio e estupro imprescritíveis"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Palmeiras estreia nesta quarta na Copa Intercontinenal contra o Toluca"
+        titulo: "Papai Noel dos Correios visita crianças em tratamento no Inca"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "INSS divulga calendário de pagamentos para 2027"
+        titulo: "Governo criará grupo de trabalho sobre torcidas organizadas"
     }
 ];
