@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Câmara aprova projeto de pacote fiscal do governo"
+        titulo: "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic"
+        titulo: "Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Aline Rocha leva medalha inédita para o país no Mundial do parabiatlo"
+        titulo: "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Inmet emite alerta vermelho para cinco estados por onda de calor"
+        titulo: "Desoneração de gasolina e etanol é prorrogada até fim do ano"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Reforma tributária: Senado aprova CBS de 10,5% para 2027"
+        titulo: "Ministério da Saúde recebe 25 mil doses de vacina contra mpox"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes"
+        titulo: "Lula diz que enviará projeto para regular supersalários de servidores"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Governo reconhece mais oito cidades do Pará afetadas por desastres"
+        titulo: "Fifa reabre venda de ingressos para Copa Feminina na segunda-feira"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Gilberto Gil recebe da USP título de doutor honoris causa"
+        titulo: "Indígenas marcam ato na sexta contra o marco temporal em frente ao STF"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom"
+        titulo: "Encontro da RNCP faz balanço dos avanços da comunicação pública"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Relator exclui taxação de alta renda do agro de pacote fiscal"
+        titulo: "Lula e Alckmin são diplomados para novo mandato presidencial"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "MEC anuncia mais 13,5 mil vagas para professor e técnico de federais"
+        titulo: "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida"
+        titulo: "Dois homens envolvidos em morte de torcedor do Botafogo são presos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Organizações apresentam 14 propostas para economia menos desigual"
+        titulo: "Organizações pedem audiência para denunciar ameaças em favelas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Emprego na indústria cai 0,5% e atinge menor nível em dois anos"
+        titulo: "INSS alerta para golpes relacionados à prova de vida"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "México aposta em comunicação direta para ampliar participação popular"
+        titulo: "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Palmeiras despacha Toluca e avança à semi da Copa Intercontinental"
+        titulo: "Calderano vence chinês de virada e avança às quartas do WTT Finals"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Conflitos políticos em universidades quase triplicam em ano eleitoral"
+        titulo: "MEC Livros libera retrospectiva para usuário rever leituras do ano"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Senado aprova proposta que torna feminicídio e estupro imprescritíveis"
+        titulo: "Caminhos da Reportagem vence 1º Prêmio Cofen de Jornalismo"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Papai Noel dos Correios visita crianças em tratamento no Inca"
+        titulo: "Portal Govinho reúne informações sobre crianças de até 6 anos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Governo criará grupo de trabalho sobre torcidas organizadas"
+        titulo: "Senado aprova PEC do ajuste fiscal; texto segue para Câmara"
     }
 ];
