@@ -1,6 +1,58 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "INPC: inflação que corrige salários acumula 4,89% em 12 meses"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Atividade econômica cresce 0,1% em outubro, informa BC"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fachin marca retomada de julgamento de ações sobre escala 5x2"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fifa sorteia nesta sexta grupos da Copa do Mundo Feminina de futebol"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Censo: 54% dos alunos na pós-graduação são mulheres"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inflação oficial fica em 0,36% em novembro, puxada por alimentos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Papa incentiva católicos a denunciarem suspeitas de abuso sexual"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Irã proíbe navegação em Ormuz de navios com escala em Israel"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inmet mantém aviso de grande perigo de onda de calor no Nordeste"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Entidades veem oportunidade para ampliar regulação de plataformas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fachin devolve a André Mendonça relatoria do Caso Master no STF"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Câmara começa a analisar PEC do ajuste fiscal"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação"
     },
     {
@@ -26,57 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Fifa reabre venda de ingressos para Copa Feminina na segunda-feira"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Indígenas marcam ato na sexta contra o marco temporal em frente ao STF"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Encontro da RNCP faz balanço dos avanços da comunicação pública"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula e Alckmin são diplomados para novo mandato presidencial"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dois homens envolvidos em morte de torcedor do Botafogo são presos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Organizações pedem audiência para denunciar ameaças em favelas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "INSS alerta para golpes relacionados à prova de vida"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Calderano vence chinês de virada e avança às quartas do WTT Finals"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "MEC Livros libera retrospectiva para usuário rever leituras do ano"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Caminhos da Reportagem vence 1º Prêmio Cofen de Jornalismo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Portal Govinho reúne informações sobre crianças de até 6 anos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Senado aprova PEC do ajuste fiscal; texto segue para Câmara"
     }
 ];
