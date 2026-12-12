@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia"
+        titulo: "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Aldeia Marakanã recebe caciques do país em apoio à demarcação"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Santarém tem segunda morte por intoxicação causada por queimadas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Trump sanciona projeto que evita paralisação do governo dos EUA"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Compras de Natal de última hora exigem atenção contra golpes online"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "EUA abrem caminho para excluir migrantes ilegais do censo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Jogador de basquete palestino está entre mortos em ataques israelenses"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Sérvia decreta luto nacional de três dias após explosão em fábrica"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Defesa Civil alerta para temporais no estado de SP até domingo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Saúde inaugura base em Recife para agilizar resposta a emergências"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo pede ao STF rejeição de ações contra jornada 5X2"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula contesta pedidos de adiamento da escala 5x2"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula defende aprovação de ajuste fiscal e nega redução de benefícios"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Alcaraz enfrenta Guto Miguel em jogo de exibição neste sábado"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Entenda o que muda com o pacote de ajuste fiscal"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Primeira fábrica de tratores da agricultura familiar ficará em Maricá"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ferroviária e Fluminense decidem título da Copinha F Petrobras"
     },
     {
         fonte: "Agência Brasil",
         titulo: "Copa Feminina: Arthur Elias alerta para caminho até eventual final"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no RJ"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Congresso promulga emenda constitucional do ajuste fiscal"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Escala 5x2: portaria estende compensação de folgas a mais categorias"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Presença de negros na pós-graduação chega a 35%; brancos são maioria"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Aneel aprova tarifa por horário para unidades com alto consumo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Confiança da indústria sobe 2 pontos em dezembro, mas segue baixa"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Quatro estados estão em nível de alerta para alta de covid-19"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Conheça os adversários do Brasil na 1ª fase da Copa do Mundo Feminina"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anvisa suspende suplementos e proíbe venda de coxinha contaminada"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dino envia a Fachin pedido da PF para investigar instituto de Mendonça"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Limite de repasse para estados e municípios fica fora do ajuste fiscal"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil conhece rivais da 1ª fase da Copa do Mundo Feminina de 2027"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Pós-graduação brasileira quase triplica em pouco mais de duas décadas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Golpistas simulam audiências judiciais para roubar dados bancários"
     }
 ];
