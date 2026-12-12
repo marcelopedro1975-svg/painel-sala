@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "INPC: inflação que corrige salários acumula 4,89% em 12 meses"
+        titulo: "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Atividade econômica cresce 0,1% em outubro, informa BC"
+        titulo: "Copa Feminina: Arthur Elias alerta para caminho até eventual final"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Fachin marca retomada de julgamento de ações sobre escala 5x2"
+        titulo: "Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no RJ"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Fifa sorteia nesta sexta grupos da Copa do Mundo Feminina de futebol"
+        titulo: "Congresso promulga emenda constitucional do ajuste fiscal"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Censo: 54% dos alunos na pós-graduação são mulheres"
+        titulo: "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs"
+        titulo: "Escala 5x2: portaria estende compensação de folgas a mais categorias"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Inflação oficial fica em 0,36% em novembro, puxada por alimentos"
+        titulo: "Presença de negros na pós-graduação chega a 35%; brancos são maioria"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Papa incentiva católicos a denunciarem suspeitas de abuso sexual"
+        titulo: "Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Irã proíbe navegação em Ormuz de navios com escala em Israel"
+        titulo: "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Inmet mantém aviso de grande perigo de onda de calor no Nordeste"
+        titulo: "Aneel aprova tarifa por horário para unidades com alto consumo"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Entidades veem oportunidade para ampliar regulação de plataformas"
+        titulo: "Confiança da indústria sobe 2 pontos em dezembro, mas segue baixa"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Fachin devolve a André Mendonça relatoria do Caso Master no STF"
+        titulo: "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Câmara começa a analisar PEC do ajuste fiscal"
+        titulo: "Quatro estados estão em nível de alerta para alta de covid-19"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação"
+        titulo: "Conheça os adversários do Brasil na 1ª fase da Copa do Mundo Feminina"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso"
+        titulo: "Anvisa suspende suplementos e proíbe venda de coxinha contaminada"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco"
+        titulo: "Dino envia a Fachin pedido da PF para investigar instituto de Mendonça"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Desoneração de gasolina e etanol é prorrogada até fim do ano"
+        titulo: "Limite de repasse para estados e municípios fica fora do ajuste fiscal"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Ministério da Saúde recebe 25 mil doses de vacina contra mpox"
+        titulo: "Brasil conhece rivais da 1ª fase da Copa do Mundo Feminina de 2027"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Lula diz que enviará projeto para regular supersalários de servidores"
+        titulo: "Pós-graduação brasileira quase triplica em pouco mais de duas décadas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Fifa reabre venda de ingressos para Copa Feminina na segunda-feira"
+        titulo: "Golpistas simulam audiências judiciais para roubar dados bancários"
     }
 ];
