@@ -1,6 +1,18 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Saiba como escolher brinquedos seguros para as crianças neste Natal"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Palácio do Alvorada inaugura árvore e programação especial de Natal"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição"
     },
     {
@@ -37,10 +49,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Defesa Civil alerta para temporais no estado de SP até domingo"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Saúde inaugura base em Recife para agilizar resposta a emergências"
     },
     {
@@ -70,13 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Primeira fábrica de tratores da agricultura familiar ficará em Maricá"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ferroviária e Fluminense decidem título da Copinha F Petrobras"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Copa Feminina: Arthur Elias alerta para caminho até eventual final"
     }
 ];
