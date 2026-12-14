@@ -1,7 +1,75 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas"
+        titulo: "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Solução definitiva para BRB sai em poucos dias, diz governadora do DF"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Trabalhador fica só com 15% do valor da indústria de superchip de IA"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Espanha conquista o título da Copa do Mundo de vela no Rio de Janeiro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Organizações e lideranças indígenas lamentam morte do cacique Raoni"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Enem 2026: saiba como consultar local de reaplicação de provas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "STF forma maioria contra delegados em gabinetes de ministros"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\""
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Bolsas de mestrado e doutorado cresceram quatro vezes desde 2002"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Instituto Nacional de IA começa a funcionar em janeiro no Recife"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dario Durigan descarta compra do BRB pela Caixa"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mercado financeiro eleva previsão da inflação para 5,2% este ano"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Enade: prazo para preencher questionário do coordenador termina hoje"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dino vota para manter início da escala 5x2 nesta quarta"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Terremoto na China mata pelo menos 61 pessoas e danifica casas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas”"
     },
     {
         fonte: "Agência Brasil",
@@ -10,73 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "China habilita mais sete frigoríficos brasileiros para exportação"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil terá CEP Digital para identificar endereços com mais precisão"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Rio: lenda do jornalismo policial, Luarlindo Ernesto morre aos 82 anos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anatel abre inscrições para concurso de fotos e vídeos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula viaja para o G20 e prevê reuniões com China, México e Canadá"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Em partida descontraída, Alcaraz vence Guto Miguel pelo Super Match"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Saiba como escolher brinquedos seguros para as crianças neste Natal"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Santarém tem segunda morte por intoxicação causada por queimadas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Trump sanciona projeto que evita paralisação do governo dos EUA"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Compras de Natal de última hora exigem atenção contra golpes online"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "EUA abrem caminho para excluir migrantes ilegais do censo"
     }
 ];
