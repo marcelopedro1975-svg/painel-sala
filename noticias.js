@@ -1,6 +1,54 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Título da Copinha coroa ano histórico da Ferroviária na base feminina"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "China habilita mais sete frigoríficos brasileiros para exportação"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasil terá CEP Digital para identificar endereços com mais precisão"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Rio: lenda do jornalismo policial, Luarlindo Ernesto morre aos 82 anos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anatel abre inscrições para concurso de fotos e vídeos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula viaja para o G20 e prevê reuniões com China, México e Canadá"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Em partida descontraída, Alcaraz vence Guto Miguel pelo Super Match"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Saiba como escolher brinquedos seguros para as crianças neste Natal"
     },
     {
@@ -9,15 +57,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Palácio do Alvorada inaugura árvore e programação especial de Natal"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Aldeia Marakanã recebe caciques do país em apoio à demarcação"
     },
     {
         fonte: "Agência Brasil",
@@ -38,45 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "EUA abrem caminho para excluir migrantes ilegais do censo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Jogador de basquete palestino está entre mortos em ataques israelenses"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Sérvia decreta luto nacional de três dias após explosão em fábrica"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Saúde inaugura base em Recife para agilizar resposta a emergências"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo pede ao STF rejeição de ações contra jornada 5X2"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula contesta pedidos de adiamento da escala 5x2"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula defende aprovação de ajuste fiscal e nega redução de benefícios"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Alcaraz enfrenta Guto Miguel em jogo de exibição neste sábado"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Entenda o que muda com o pacote de ajuste fiscal"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Primeira fábrica de tratores da agricultura familiar ficará em Maricá"
     }
 ];
