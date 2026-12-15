@@ -2,26 +2,26 @@ var MERCADO_BRASIL = [
     {
         nome: "Bitcoin",
         simbolo: "BTC",
-        valor: "US$ 47.909",
-        variacao: "▲ 1,16%"
+        valor: "US$ 44.720",
+        variacao: "▼ 5,48%"
     },
     {
         nome: "Dólar",
         simbolo: "USD",
-        valor: "R$ 5,74",
-        variacao: "▲ 0,11%"
+        valor: "R$ 5,77",
+        variacao: "▲ 0,49%"
     },
     {
         nome: "IFIX",
         simbolo: "IFIX.SA",
-        valor: "3.506,56",
-        variacao: "▼ 0,23%"
+        valor: "3.507,25",
+        variacao: "▲ 0,02%"
     },
     {
         nome: "Ibovespa",
         simbolo: "^BVSP",
-        valor: "165.174",
-        variacao: "▼ 0,24%"
+        valor: "163.550",
+        variacao: "▼ 0,98%"
     }
 ];
 
@@ -29,19 +29,19 @@ var MERCADO_EUA = [
     {
         nome: "S&P 500",
         simbolo: "^GSPC",
-        valor: "7.066",
-        variacao: "▼ 3,16%"
+        valor: "6.985",
+        variacao: "▼ 3,29%"
     },
     {
         nome: "Nasdaq",
         simbolo: "^IXIC",
-        valor: "23.588",
-        variacao: "▼ 2,48%"
+        valor: "23.309",
+        variacao: "▼ 2,17%"
     },
     {
         nome: "Dow Jones",
         simbolo: "^DJI",
-        valor: "48.994",
-        variacao: "▼ 3,48%"
+        valor: "48.500",
+        variacao: "▼ 3,81%"
     }
 ];
