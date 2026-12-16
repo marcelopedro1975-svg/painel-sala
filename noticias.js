@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Trump e Xi têm protagonismo no G20; trégua comercial está perto do fim"
+        titulo: "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI"
+        titulo: "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Em meio a debate sobre salário, Fachin defende responsabilidade fiscal"
+        titulo: "EBC adota medidas para implantar escala 5x2 para todos os empregados"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Mudanças do Clima: Casa Civil estuda auxilio para agricultura familiar"
+        titulo: "PF desarticula quadrilha que agia contra correntistas da Caixa"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Resultado individual de exame para docentes será publicado nesta terça"
+        titulo: "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Inep reaplica Enem a partir de hoje para quem perdeu provas regulares"
+        titulo: "Brasil não assina documento final do G20 divulgado pela Casa Branca"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Estudo vê impactos do El Niño em sistemas elétricos da América Latina"
+        titulo: "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Ibaneis Rocha é alvo de nova fase da Operação Compliance Zero"
+        titulo: "Brasil chega a quase 3 mil casos de mpox em 2026"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Aviões colidem no solo em aeroporto de Nova York"
+        titulo: "Bolsa volta a cair e fecha no menor nível desde janeiro"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022"
+        titulo: "Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "São Paulo tem primeira morte por Mpox em 2026"
+        titulo: "Inter contrata técnico Jair Ventura para campanha na Série B de 2027"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Ex-dirigentes de fundo de pensão de Itaguaí são alvos de ação do MPRJ"
+        titulo: "Tempo médio de espera do INSS cai para 21 dias em dezembro"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Calderano encerra 2026 com título inédito para o país no WTT Finals"
+        titulo: "Farmácia Popular vai ofertar medicamentos manipulados pediátricos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa"
+        titulo: "A um dia da mudança, mais da metade de acordos prevê escala 5x2"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL"
+        titulo: "Justiça mantém prisão de assaltantes de mosteiro no Rio"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Solução definitiva para BRB sai em poucos dias, diz governadora do DF"
+        titulo: "TRF-3 condena grupo que usou nome de passageiras para despachar drogas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Trabalhador fica só com 15% do valor da indústria de superchip de IA"
+        titulo: "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Espanha conquista o título da Copa do Mundo de vela no Rio de Janeiro"
+        titulo: "Maioria do STF mantém para amanhã início da escala 5x2"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi"
+        titulo: "Brasil, México e Canadá anunciam cooperação e aumento do comércio"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Enem 2026: saiba como consultar local de reaplicação de provas"
+        titulo: "Fachin passa mal após sessão do CNJ e é levado a hospital em Brasília"
     }
 ];
