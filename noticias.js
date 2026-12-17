@@ -1,6 +1,38 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Pampa: agricultura avança sobre campos nativos usados como pastos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Prêmio Jovem Cientista: mulheres vencem nas três categorias"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Marcio Pochmann defende criação de big tech pública brasileira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Livro dos Heróis e Heroínas do Rio de Janeiro ganha versão física"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "MPRJ e Polícia fazem operação contra contraventor e crime organizado"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Professor André Aires, espancado no Rio, recebe alta hospitalar"
     },
     {
@@ -46,37 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Motta recebe apoio de 15 partidos para manter presidência da Câmara"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Senado aprova política nacional de economia circular"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Esqui cross-country: Ribera é ouro e Aline Rocha prata na Finlândia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Acervo da Biblioteca Nacional será usado para criar IA brasileira"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "ViaMobilidade tem sete dias para se pronunciar sobre processos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "São Paulo confirma segunda morte por mpox em 2026"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fux manda TRE do Paraná diplomar Deltan Dallagnol como senador"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fachin recebe alta após noite em hospital e preside sessão do STF"
     }
 ];
