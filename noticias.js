@@ -1,6 +1,14 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Professor André Aires, espancado no Rio, recebe alta hospitalar"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Chuva e ventos fortes provocam transtornos em municípios do Rio"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro"
     },
     {
@@ -30,10 +38,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Estado brasileiro é condenado por falhas em caso de morte de bebês"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Chuva bloqueia Marginal Tietê e prefeitura suspende rodízio em SP"
     },
     {
         fonte: "Agência Brasil",
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Fachin recebe alta após noite em hospital e preside sessão do STF"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE"
     }
 ];
