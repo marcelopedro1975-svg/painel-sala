@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027"
+        titulo: "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Pampa: agricultura avança sobre campos nativos usados como pastos"
+        titulo: "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Prêmio Jovem Cientista: mulheres vencem nas três categorias"
+        titulo: "Fazenda defende limitar verbas indenizatórias a 20% acima do teto"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP"
+        titulo: "Dois terços dos resíduos plásticos coletados deixam de ser reciclados"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Marcio Pochmann defende criação de big tech pública brasileira"
+        titulo: "Governo institucionaliza Força Nacional do SUS e premia cientistas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Livro dos Heróis e Heroínas do Rio de Janeiro ganha versão física"
+        titulo: "Programa Caminhos da Reportagem vence prêmio de TVs latinoamericanas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas"
+        titulo: "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "MPRJ e Polícia fazem operação contra contraventor e crime organizado"
+        titulo: "STM mantém penas de militares por furto de armas do Exército em SP"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Professor André Aires, espancado no Rio, recebe alta hospitalar"
+        titulo: "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Chuva e ventos fortes provocam transtornos em municípios do Rio"
+        titulo: "Moraes inicia revisão de penas de condenados pelo 8 de janeiro"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro"
+        titulo: "Galípolo vê risco em punir bancos por recusar serviços a políticos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias"
+        titulo: "Catálogo reúne informações de quase 190 mil espécies da biodiversidade"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Tarifas de preservativos femininos e simuladores médicos são zeradas"
+        titulo: "Santos e Athletico-PR conhecem adversários na Pré-Libertadores"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Câmara aprova PL que proíbe recusa de abertura de conta a políticos"
+        titulo: "TSE: maioria vota contra candidatura de Dallagnol; Mendonça pede vista"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "PL dos Mercados Digitais é aprovado no Senado e segue para sanção"
+        titulo: "Governo pode devolver outorgas para facilitar fim das bets"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Anvisa proíbe importação de insumos para canetas emagrecedoras"
+        titulo: "Durigan estima impacto de R$ 100 bi de aumento do teto do Simples"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas"
+        titulo: "José Sarney está internado com pneumonia e insuficiência cardíaca"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Estado brasileiro é condenado por falhas em caso de morte de bebês"
+        titulo: "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Câmara aprova regras para produção e venda de suplementos alimentares"
+        titulo: "Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Motta recebe apoio de 15 partidos para manter presidência da Câmara"
+        titulo: "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal"
     }
 ];
