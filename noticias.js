@@ -1,6 +1,38 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "STF mantém início da reforma tributária em janeiro de 2027"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fux homologa acordo para salvar o BRB e manter banco público"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula participa de Natal dos Catadores e Catadoras em São Paulo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Receita Federal terá concurso com 146 vagas e salário de R$ 22 mil"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Boletim médico informa que estado de saúde de Sarney é estável"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Ex-presidente José Sarney é transferido para hospital em São Paulo"
     },
     {
@@ -41,42 +73,10 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Mulheres de 15 a 49 anos avaliam saúde física e mental como muito boa"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Fachin faz apelo para TSE definir situação de Dallagnol"
     },
     {
         fonte: "Agência Brasil",
         titulo: "Empresas têm até esta sexta para pagar segunda parcela do 13º"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fux manda restabelecer validade de diplomação de Deltan Dallagnol"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Congresso derruba 18 vetos e restabelece reajustes de servidores"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Cristian Ribera fatura 2º ouro em Copa do Mundo de esqui cross-country"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol"
     }
 ];
