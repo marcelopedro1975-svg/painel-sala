@@ -1,6 +1,34 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fux manda restabelecer validade de diplomação de Deltan Dallagnol"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Congresso derruba 18 vetos e restabelece reajustes de servidores"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Cristian Ribera fatura 2º ouro em Copa do Mundo de esqui cross-country"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Finep premia pesquisadores das empresas e da academia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol"
     },
     {
@@ -22,10 +50,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "TSE suspende diplomação de Deltan Dallagnol"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Estudantes da Uerj denunciam racismo em grupo de WhatsApp"
     },
     {
         fonte: "Agência Brasil",
@@ -54,29 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Fazenda defende limitar verbas indenizatórias a 20% acima do teto"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo institucionaliza Força Nacional do SUS e premia cientistas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "STM mantém penas de militares por furto de armas do Exército em SP"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes inicia revisão de penas de condenados pelo 8 de janeiro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Galípolo vê risco em punir bancos por recusarem serviços a políticos"
     }
 ];
