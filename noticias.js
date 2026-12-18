@@ -1,6 +1,14 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Empresas têm até esta sexta para pagar segunda parcela do 13º"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões"
     },
     {
@@ -37,10 +45,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio"
     },
     {
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fazenda defende limitar verbas indenizatórias a 20% acima do teto"
     }
 ];
