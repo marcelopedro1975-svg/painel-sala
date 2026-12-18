@@ -1,11 +1,59 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Empresas têm até esta sexta para pagar segunda parcela do 13º"
+        titulo: "Ex-presidente José Sarney é transferido para hospital em São Paulo"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta"
+        titulo: "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fachin envia proposta de novo código de conduta a ministros do STF"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Salário mínimo deve chegar a R$ 1.743 em 2027"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo entrega 2.254 moradias em dez cidades de oito estados"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Contas externas têm déficit de US$ 4,4 bilhões em novembro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mulheres de 15 a 49 anos avaliam saúde física e mental como muito boa"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fachin faz apelo para TSE definir situação de Dallagnol"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Empresas têm até esta sexta para pagar segunda parcela do 13º"
     },
     {
         fonte: "Agência Brasil",
@@ -29,54 +77,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Finep premia pesquisadores das empresas e da academia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula destaca papel das Forças Armadas na defesa da democracia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mpox: entenda sintomas, transmissão, vacinação e tratamento"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TSE suspende diplomação de Deltan Dallagnol"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Gilmar pede sessão urgente para limitar decisões individuais no STF"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "BRB continuará público após acordo para enfrentar crise, diz Celina"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário"
     }
 ];
