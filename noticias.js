@@ -1,6 +1,10 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox"
     },
     {
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fachin envia proposta de novo código de conduta a ministros do STF"
     }
 ];
