@@ -1,6 +1,42 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo lança projeto para ampliar cidadania digital em favelas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "AGU processa Meta e TikTok por lucros com anúncios de bets"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "BC limita repasses de dinheiro à noite e nos fins de semana"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Homicídio e feminicídio registram queda em 2026, aponta ministério"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Novas manchas de óleo devem chegar ao litoral da Paraíba"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "STF mantém início da reforma tributária em janeiro de 2027"
     },
     {
@@ -25,10 +61,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Receita Federal terá concurso com 146 vagas e salário de R$ 22 mil"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Boletim médico informa que estado de saúde de Sarney é estável"
     },
     {
@@ -46,37 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Fachin envia proposta de novo código de conduta a ministros do STF"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Salário mínimo deve chegar a R$ 1.743 em 2027"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo entrega 2.254 moradias em dez cidades de oito estados"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Contas externas têm déficit de US$ 4,4 bilhões em novembro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fachin faz apelo para TSE definir situação de Dallagnol"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Empresas têm até esta sexta para pagar segunda parcela do 13º"
     }
 ];
