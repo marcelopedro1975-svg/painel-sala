@@ -1,6 +1,34 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Rio alerta para mudança na circulação do vírus da Influenza A"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Receita recupera R$ 30 bilhões em negociações tributárias"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Especial da TV Brasil celebra Leny Andrade no programa Cena Music"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Tesouro lança portal com dados de diversidade em empresas estaduais"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Transposição do Velho Chico agiu como seguro durante seca, diz estudo"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares"
     },
     {
@@ -37,10 +65,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Novas manchas de óleo devem chegar ao litoral da Paraíba"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "STF mantém início da reforma tributária em janeiro de 2027"
     },
     {
@@ -54,29 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula participa de Natal dos Catadores e Catadoras em São Paulo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Boletim médico informa que estado de saúde de Sarney é estável"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ex-presidente José Sarney é transferido para hospital em São Paulo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1"
     }
 ];
