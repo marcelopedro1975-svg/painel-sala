@@ -1,7 +1,39 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Setor produtivo elogia adiamento da reforma tributária pelo governo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Avião monomotor com propaganda cai no mar e piloto se salva no Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fachin cria colegiado com poder de suspender pagamento de precatórios"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo aceita aumentar período de testes da reforma tributária"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Defesa Civil do Rio alerta para possível chuva forte na capital"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasil deve registrar menor número de casos de malária em 48 anos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "STF condena ex-assessor de Moraes a 11 anos de prisão"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasil adere à Carta Internacional de Dados Abertos"
     },
     {
         fonte: "Agência Brasil",
@@ -13,11 +45,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas"
+        titulo: "STF fará audiência para discutir reparação a vítimas de Brumadinho"
     },
     {
         fonte: "Agência Brasil",
@@ -33,15 +61,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Inmet emite alerta laranja para tempestades em quatro estados"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Caminhos da Reportagem mostra educação bilíngue na fronteira"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem"
     },
     {
         fonte: "Agência Brasil",
@@ -58,25 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Tesouro lança portal com dados de diversidade em empresas estaduais"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo lança projeto para ampliar cidadania digital em favelas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "AGU processa Meta e TikTok por lucros com anúncios de bets"
     }
 ];
