@@ -1,15 +1,55 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "STF condena ex-assessor de Moraes a 11 anos de prisão"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dosimetria já reduziu penas de 107 condenados por atos golpistas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "MPF processa influenciador e redes sociais por ataques a Ana Elisa"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inmet emite alerta laranja para tempestades em quatro estados"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Caminhos da Reportagem mostra educação bilíngue na fronteira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Rio alerta para mudança na circulação do vírus da Influenza A"
     },
     {
         fonte: "Agência Brasil",
         titulo: "Receita recupera R$ 30 bilhões em negociações tributárias"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Especial da TV Brasil celebra Leny Andrade no programa Cena Music"
     },
     {
         fonte: "Agência Brasil",
@@ -22,10 +62,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Tesouro lança portal com dados de diversidade em empresas estaduais"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Transposição do Velho Chico agiu como seguro durante seca, diz estudo"
     },
     {
         fonte: "Agência Brasil",
@@ -42,41 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "AGU processa Meta e TikTok por lucros com anúncios de bets"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "BC limita repasses de dinheiro à noite e nos fins de semana"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Homicídio e feminicídio registram queda em 2026, aponta ministério"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "STF mantém início da reforma tributária em janeiro de 2027"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fux homologa acordo para salvar o BRB e manter banco público"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027"
     }
 ];
