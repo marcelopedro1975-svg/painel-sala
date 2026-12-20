@@ -1,6 +1,10 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Setor produtivo elogia adiamento da reforma tributária pelo governo"
     },
     {
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1"
     }
 ];
