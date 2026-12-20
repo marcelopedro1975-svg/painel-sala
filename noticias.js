@@ -1,6 +1,46 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Exposição fotográfica em São Luís faz homenagem aos impérios africanos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Uso do termo “tia” cresce apesar de lei que reconhece professores"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Espetáculo natalino no Recife ressalta elementos da cultura nordestina"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Presente de Natal: vencedores do Jabuti compartilham dicas de livros"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC"
     },
     {
@@ -9,19 +49,11 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Avião monomotor com propaganda cai no mar e piloto se salva no Rio"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Fachin cria colegiado com poder de suspender pagamento de precatórios"
     },
     {
         fonte: "Agência Brasil",
         titulo: "Governo aceita aumentar período de testes da reforma tributária"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Defesa Civil do Rio alerta para possível chuva forte na capital"
     },
     {
         fonte: "Agência Brasil",
@@ -37,10 +69,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Brasil adere à Carta Internacional de Dados Abertos"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio"
     },
     {
@@ -50,33 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "STF fará audiência para discutir reparação a vítimas de Brumadinho"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "MPF processa influenciador e redes sociais por ataques a Ana Elisa"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Caminhos da Reportagem mostra educação bilíngue na fronteira"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Rio alerta para mudança na circulação do vírus da Influenza A"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Receita recupera R$ 30 bilhões em negociações tributárias"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde"
     }
 ];
