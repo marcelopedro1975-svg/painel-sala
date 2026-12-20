@@ -1,6 +1,30 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo federal edita Medida Provisória para proteger depósitos no BRB"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula reprova submissão a líderes estrangeiros e propõe bloco regional"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Maioria dos consumidores deixa compras de Natal para a última semana"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia"
     },
     {
@@ -13,11 +37,11 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV"
+        titulo: "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas"
+        titulo: "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV"
     },
     {
         fonte: "Agência Brasil",
@@ -26,22 +50,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Uso do termo “tia” cresce apesar de lei que reconhece professores"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Espetáculo natalino no Recife ressalta elementos da cultura nordestina"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Presente de Natal: vencedores do Jabuti compartilham dicas de livros"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC"
     },
     {
         fonte: "Agência Brasil",
@@ -70,13 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dosimetria já reduziu penas de 107 condenados por atos golpistas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "STF fará audiência para discutir reparação a vítimas de Brumadinho"
     }
 ];
