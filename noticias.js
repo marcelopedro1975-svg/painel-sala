@@ -41,10 +41,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais"
     },
     {
@@ -78,5 +74,9 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dosimetria já reduziu penas de 107 condenados por atos golpistas"
     }
 ];
