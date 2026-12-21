@@ -1,6 +1,54 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Toffoli homologa acordo que adia reforma tributária em dois meses"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Regulamentação da Inteligência Artificial fica para fevereiro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Pix bate recorde e supera 331 milhões de transações em um dia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Moraes reduz penas de mais 27 condenados por atos golpistas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governadores do Nordeste discutem recursos e crise climática com União"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Começa hoje julgamento sobre decisões monocráticas no STF"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Tiroteio deixa oito mortos e três feridos em Salvador"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Programa Pé-de-Meia paga mais uma parcela a estudantes do ensino médio"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula"
     },
     {
@@ -30,53 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Exposição fotográfica em São Luís faz homenagem aos impérios africanos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Uso do termo “tia” cresce apesar de lei que reconhece professores"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Setor produtivo elogia adiamento da reforma tributária pelo governo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fachin cria colegiado com poder de suspender pagamento de precatórios"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo aceita aumentar período de testes da reforma tributária"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil deve registrar menor número de casos de malária em 48 anos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "STF condena ex-assessor de Moraes a 11 anos de prisão"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dosimetria já reduziu penas de 107 condenados por atos golpistas"
     }
 ];
