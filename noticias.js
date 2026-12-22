@@ -1,6 +1,54 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Moraes reduz pena de mais 50 condenados por tentativa de golpe"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Recesso parlamentar começa nesta quarta-feira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Identidade visual da plataforma SouGov passa por mudança"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "André Mendonça suspende julgamento de decisões monocráticas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Defesa Civil de São Paulo alerta para temporais em partes do estado"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Polícia Civil e Gaeco fazem operação contra PCC em São Paulo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Bancos terão horários especiais de funcionamento no fim do ano"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Prefeitura do Rio lança plano municipal de segurança pública"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Receita abre consulta a lote da malha fina do Imposto de renda"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Motta diz que inquérito no caso Master comprovará correção de conduta"
     },
     {
@@ -10,10 +58,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Dino pede destaque, e STF levará reforma tributária ao plenário físico"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online"
     },
     {
         fonte: "Agência Brasil",
@@ -34,49 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Súmula do STF vai barrar pautas-bomba em todas as esferas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Número de identidades digitais de crianças chega a 2 milhões no país"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Congresso aprova tornar obsolescência programada uma prática abusiva"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anvisa proíbe venda de produto antimofo, sem registro sanitário"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governador de Sergipe presidirá o Consórcio Nordeste em 2027"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Plenário do STF vai avaliar adiamento da reforma tributária para março"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Câmara aprova exigência de educador físico em academias; veja regras"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "STF aprova acordo de R$ 1 bilhão entre União e Rondônia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Inep divulga resultados individuais do Encceja 2026"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Toffoli homologa acordo que adia reforma tributária em dois meses"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Regulamentação da Inteligência Artificial fica para fevereiro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Pix bate recorde e supera 331 milhões de transações em um dia"
     }
 ];
