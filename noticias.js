@@ -1,6 +1,58 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Policiais são denunciados por obstruir câmeras na Operação Contenção"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Celina envia à Câmara projeto para executar reestruturação do BRB"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Goiás registra primeira morte por Mpox; 26 casos são investigados"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anvisa proíbe venda de incensos, cosméticos e produto médico"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasileira se torna primeira mestra surdocega da América Latina"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Seis em cada dez roubos na capital paulista têm celulares como alvo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ministro defende frente ampla com lealdade a Lula no Congresso"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Moraes reduz pena de mais 50 condenados por tentativa de golpe"
     },
     {
@@ -9,35 +61,11 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Identidade visual da plataforma SouGov passa por mudança"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "André Mendonça suspende julgamento de decisões monocráticas"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Defesa Civil de São Paulo alerta para temporais em partes do estado"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Polícia Civil e Gaeco fazem operação contra PCC em São Paulo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Bancos terão horários especiais de funcionamento no fim do ano"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Prefeitura do Rio lança plano municipal de segurança pública"
+        titulo: "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox"
     },
     {
         fonte: "Agência Brasil",
@@ -50,33 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Motta diz que inquérito no caso Master comprovará correção de conduta"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil encerra World Masters de Judô com um ouro e dois bronzes"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dino pede destaque, e STF levará reforma tributária ao plenário físico"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TSE vai apurar redução na frota de ônibus em Salvador durante eleição"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Vanessa Dolce de Faria será secretária-geral do Itamaraty"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Policiais são denunciados por tortura na Operação Contenção, no RJ"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Súmula do STF vai barrar pautas-bomba em todas as esferas"
     }
 ];
