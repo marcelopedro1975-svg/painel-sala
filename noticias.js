@@ -1,6 +1,74 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "TSE vai apurar redução na frota de ônibus em Salvador durante eleição"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Vanessa Dolce de Faria será secretária-geral do Itamaraty"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Policiais são denunciados por tortura na Operação Contenção, no RJ"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Súmula do STF vai barrar pautas-bomba em todas as esferas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Número de identidades digitais de crianças chega a 2 milhões no país"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Gilmar Mendes vota contra guerra de decisões monocráticas no STF"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo aponta redução de óleo no litoral de três estados do Nordeste"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Congresso aprova tornar obsolescência programada uma prática abusiva"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anvisa proíbe venda de produto antimofo, sem registro sanitário"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governador de Sergipe presidirá o Consórcio Nordeste em 2027"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Plenário do STF vai avaliar adiamento da reforma tributária para março"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Câmara aprova exigência de educador físico em academias; veja regras"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "STF aprova acordo de R$ 1 bilhão entre União e Rondônia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inep divulga resultados individuais do Encceja 2026"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Toffoli homologa acordo que adia reforma tributária em dois meses"
     },
     {
@@ -10,73 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Pix bate recorde e supera 331 milhões de transações em um dia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes reduz penas de mais 27 condenados por atos golpistas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governadores do Nordeste discutem recursos e crise climática com União"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Começa hoje julgamento sobre decisões monocráticas no STF"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Tiroteio deixa oito mortos e três feridos em Salvador"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Programa Pé-de-Meia paga mais uma parcela a estudantes do ensino médio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo federal edita Medida Provisória para proteger depósitos no BRB"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula reprova submissão a líderes estrangeiros e propõe bloco regional"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Maioria dos consumidores deixa compras de Natal para a última semana"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros"
     }
 ];
