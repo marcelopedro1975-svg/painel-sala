@@ -1,6 +1,22 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Motta diz que inquérito no caso Master comprovará correção de conduta"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasil encerra World Masters de Judô com um ouro e dois bronzes"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dino pede destaque, e STF levará reforma tributária ao plenário físico"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "TSE vai apurar redução na frota de ônibus em Salvador durante eleição"
     },
     {
@@ -22,22 +38,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Número de identidades digitais de crianças chega a 2 milhões no país"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Gilmar Mendes vota contra guerra de decisões monocráticas no STF"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo aponta redução de óleo no litoral de três estados do Nordeste"
     },
     {
         fonte: "Agência Brasil",
