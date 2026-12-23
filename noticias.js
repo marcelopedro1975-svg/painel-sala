@@ -41,10 +41,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília"
     },
     {
@@ -78,5 +74,9 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
     }
 ];
