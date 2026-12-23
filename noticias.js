@@ -1,6 +1,50 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Planalto afirma que segurança para a posse de Lula está garantida"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Sobe para dois número de mortos em desabamento na Grande SP"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Paraguai declara catástrofe climática em todo o país"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Prefeito do Rio sanciona taxa do turismo na cidade"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Bombeiros confirmam morte em imóvel que desabou na Grande SP"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Brasil aceita embaixador dos EUA e países fecham acordo"
     },
     {
@@ -13,15 +57,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "BC comunica exposição de dados de 471 mil chaves Pix"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo não encontra novas manchas de óleo no mar do Nordeste"
     },
     {
         fonte: "Agência Brasil",
@@ -42,41 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anvisa proíbe venda de incensos, cosméticos e produto médico"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasileira se torna primeira mestra surdocega da América Latina"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ministro defende frente ampla com lealdade a Lula no Congresso"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes reduz pena de mais 50 condenados por tentativa de golpe"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Recesso parlamentar começa nesta quarta-feira"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "André Mendonça suspende julgamento de decisões monocráticas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
     }
 ];
