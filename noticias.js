@@ -1,6 +1,34 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Brasil aceita embaixador dos EUA e países fecham acordo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anac amplia presença de fiscais em 19 aeroportos do país"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "BC comunica exposição de dados de 471 mil chaves Pix"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo não encontra novas manchas de óleo no mar do Nordeste"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Policiais são denunciados por obstruir câmeras na Operação Contenção"
     },
     {
@@ -21,10 +49,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Anvisa proíbe venda de incensos, cosméticos e produto médico"
     },
     {
@@ -37,19 +61,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Seis em cada dez roubos na capital paulista têm celulares como alvo"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Ministro defende frente ampla com lealdade a Lula no Congresso"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste"
     },
     {
         fonte: "Agência Brasil",
@@ -66,17 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Receita abre consulta a lote da malha fina do Imposto de renda"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Motta diz que inquérito no caso Master comprovará correção de conduta"
     }
 ];
