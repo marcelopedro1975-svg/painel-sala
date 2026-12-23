@@ -1,15 +1,63 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "BNDES seleciona instituições para o Restaura Rio Doce"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Receita apreende produtos com indícios de irregularidades no Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula assina indulto de Natal que exclui crimes contra a democracia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo e Justiça reconhecem erro na prisão de chineses na ditadura"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Crimes contra mulheres tem aumento no estado de São Paulo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula anuncia Rui Costa no Ministério de Minas e Energia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Trabuco anuncia equipe econômica do Ministério da Fazenda"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Planalto afirma que segurança para a posse de Lula está garantida"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Sobe para dois número de mortos em desabamento na Grande SP"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares"
     },
     {
         fonte: "Agência Brasil",
@@ -25,58 +73,10 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Bombeiros confirmam morte em imóvel que desabou na Grande SP"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%"
     },
     {
         fonte: "Agência Brasil",
         titulo: "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil aceita embaixador dos EUA e países fecham acordo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anac amplia presença de fiscais em 19 aeroportos do país"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "BC comunica exposição de dados de 471 mil chaves Pix"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Policiais são denunciados por obstruir câmeras na Operação Contenção"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Celina envia à Câmara projeto para executar reestruturação do BRB"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Goiás registra primeira morte por Mpox; 26 casos são investigados"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília"
     }
 ];
