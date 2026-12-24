@@ -1,6 +1,50 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Justiça decreta prisão de responsável por obra ao lado de desabamento"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo publica decreto que regulamenta salário-paternidade"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Defeso do caranguejo-uçá já está em vigor em dez estados"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo brasileiro repudia declarações dos EUA contra Cuba"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Decreto que fixa salário mínimo em R$ 1.743 é publicado"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "PRF intensifica fiscalização nas rodovias que cortam o Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Onda de calor predomina em grande parte do país neste Natal"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Bombeiros encontram terceiro corpo em desabamento na Grande SP"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Com bandeira tarifária verde, energia não terá custo extra em janeiro"
     },
     {
@@ -25,18 +69,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Rio registra 41°C nesta quarta e aciona nível Calor 5 pela 1ª vez"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Queimadas no Pará impulsionam degradação florestal na Amazônia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "BNDES seleciona instituições para o Restaura Rio Doce"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Receita apreende produtos com indícios de irregularidades no Rio"
     },
     {
@@ -46,37 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Lula assina indulto de Natal que exclui crimes contra a democracia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula anuncia Rui Costa no Ministério de Minas e Energia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Trabuco anuncia equipe econômica do Ministério da Fazenda"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Planalto afirma que segurança para a posse de Lula está garantida"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Paraguai declara catástrofe climática em todo o país"
     }
 ];
