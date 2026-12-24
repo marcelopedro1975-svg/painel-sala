@@ -1,6 +1,38 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "PGR pede que Fachin reassuma relatoria do caso Master"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo divulga datas de pagamento do Bolsa Família 2027; confira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mais 57 condenados pelos atos golpistas têm pena reduzida"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Plataforma P-79 atinge topo de produção diária de 180 mil barris"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Santarém volta a registrar fumaça e baixa qualidade do ar"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ondas de calor são desastres silenciosos, alerta pesquisadora"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo"
     },
     {
@@ -13,35 +45,11 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Justiça decreta prisão de responsável por obra ao lado de desabamento"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo publica decreto que regulamenta salário-paternidade"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Defeso do caranguejo-uçá já está em vigor em dez estados"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Governo brasileiro repudia declarações dos EUA contra Cuba"
     },
     {
         fonte: "Agência Brasil",
         titulo: "Decreto que fixa salário mínimo em R$ 1.743 é publicado"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "PRF intensifica fiscalização nas rodovias que cortam o Rio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Onda de calor predomina em grande parte do país neste Natal"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Bombeiros encontram terceiro corpo em desabamento na Grande SP"
     },
     {
         fonte: "Agência Brasil",
@@ -70,13 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Receita apreende produtos com indícios de irregularidades no Rio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula assina indulto de Natal que exclui crimes contra a democracia"
     }
 ];
