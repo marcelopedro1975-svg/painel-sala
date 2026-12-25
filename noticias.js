@@ -1,19 +1,43 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Banco do Brasil passa a vender eSIM dos Correios por aplicativo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Síndrome Respiratória Aguda Grave mantém aumento no país"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Nigéria: tumulto mata 19 após boato sobre distribuição de comida"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Covid-19: nova variante já se espalhou para todas as regiões do Brasil"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "GDF cria estatal para administrar reestruturação do BRB"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brincar com as crianças pode ser o melhor presente, diz pesquisadora"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Saiba regras para trocar e devolver compras de Natal em lojas"
     },
     {
         fonte: "Agência Brasil",
         titulo: "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC"
     },
     {
         fonte: "Agência Brasil",
@@ -30,14 +54,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Plataforma P-79 atinge topo de produção diária de 180 mil barris"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Santarém volta a registrar fumaça e baixa qualidade do ar"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ondas de calor são desastres silenciosos, alerta pesquisadora"
     },
     {
         fonte: "Agência Brasil",
@@ -62,21 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Com bandeira tarifária verde, energia não terá custo extra em janeiro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Congresso suspende resolução que orienta abortos a vítimas de estupro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Câmara do DF aprova em 1º turno estatal para socorrer BRB"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Fachin: ameaças a membros do STF afrontam independência do Judiciário"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dólar cai para R$ 5,64 após confirmação de equipe econômica"
     }
 ];
