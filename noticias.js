@@ -1,6 +1,10 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos"
     },
     {
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Wellington Dias deixará ministério para ser líder do governo no Senado"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Receita apreende produtos com indícios de irregularidades no Rio"
     }
 ];
