@@ -1,6 +1,10 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Saiba regras para trocar e devolver compras de Natal em lojas"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets"
     },
     {
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Dólar cai para R$ 5,64 após confirmação de equipe econômica"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Wellington Dias deixará ministério para ser líder do governo no Senado"
     }
 ];
