@@ -1,6 +1,18 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Exposição no Rio traz a história de quilombos do Pará e do Maranhão"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Banco do Brasil passa a vender eSIM dos Correios por aplicativo"
     },
     {
@@ -26,10 +38,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "GDF cria estatal para administrar reestruturação do BRB"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brincar com as crianças pode ser o melhor presente, diz pesquisadora"
     },
     {
         fonte: "Agência Brasil",
@@ -70,13 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Governo brasileiro repudia declarações dos EUA contra Cuba"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Decreto que fixa salário mínimo em R$ 1.743 é publicado"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Com bandeira tarifária verde, energia não terá custo extra em janeiro"
     }
 ];
