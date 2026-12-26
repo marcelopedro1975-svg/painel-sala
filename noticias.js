@@ -1,7 +1,19 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Programação leva público ao Museu da Imagem e do Som no Rio"
     },
     {
         fonte: "Agência Brasil",
@@ -26,18 +38,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Justiça manda restabelecer energia a consumidores no Rio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Capital paulista tem Natal mais quente desde 1943"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Exposição no Rio traz a história de quilombos do Pará e do Maranhão"
     },
     {
         fonte: "Agência Brasil",
