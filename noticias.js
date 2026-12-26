@@ -1,6 +1,42 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mobilidade urbana é questão de desigualdade social, diz especialista"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Vizinho de casa de repouso salvou cinco idosos em Porto Belo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Justiça manda restabelecer energia a consumidores no Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Capital paulista tem Natal mais quente desde 1943"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Exposição no Rio traz a história de quilombos do Pará e do Maranhão"
     },
     {
@@ -9,23 +45,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Banco do Brasil passa a vender eSIM dos Correios por aplicativo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Síndrome Respiratória Aguda Grave mantém aumento no país"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira"
     },
     {
         fonte: "Agência Brasil",
@@ -58,25 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Mais 57 condenados pelos atos golpistas têm pena reduzida"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Plataforma P-79 atinge topo de produção diária de 180 mil barris"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo brasileiro repudia declarações dos EUA contra Cuba"
     }
 ];
