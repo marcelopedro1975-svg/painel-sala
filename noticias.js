@@ -1,6 +1,26 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Milhares de cariocas sofrem quinto dia de calor extremo sem energia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "PF prende advogado investigado por incitar atentado contra Lula"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C"
     },
     {
@@ -18,26 +38,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Programação leva público ao Museu da Imagem e do Som no Rio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mobilidade urbana é questão de desigualdade social, diz especialista"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura"
     },
     {
         fonte: "Agência Brasil",
