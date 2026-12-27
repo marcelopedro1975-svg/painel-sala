@@ -1,6 +1,14 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Polícia do Rio apura morte de jovem na Cidade de Deus"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes"
     },
     {
@@ -30,14 +38,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Vizinho de casa de repouso salvou cinco idosos em Porto Belo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)"
     },
     {
         fonte: "Agência Brasil",
