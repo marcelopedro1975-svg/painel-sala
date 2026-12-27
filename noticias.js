@@ -1,6 +1,38 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Atleta brasileira retorna ao país após mais de um ano presa na Rússia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Economia Circular vai integrar currículos da Educação Profissional"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "EBC esclarece atuação na cobertura da posse"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Milhares de cariocas sofrem quinto dia de calor extremo sem energia"
     },
     {
@@ -14,18 +46,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "PF prende advogado investigado por incitar atentado contra Lula"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Polícia do Rio apura morte de jovem na Cidade de Deus"
     },
     {
         fonte: "Agência Brasil",
@@ -58,25 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "GDF cria estatal para administrar reestruturação do BRB"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Saiba regras para trocar e devolver compras de Natal em lojas"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "PGR pede que Fachin reassuma relatoria do caso Master"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo divulga datas de pagamento do Bolsa Família 2027; confira"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mais 57 condenados pelos atos golpistas têm pena reduzida"
     }
 ];
