@@ -1,6 +1,14 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Pesquisadores brasileiros propõem reconhecimento da ciência indígena"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Códigos Negros busca arte que use IA para reverter imaginário racista"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença"
     },
     {
@@ -41,10 +49,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "PF prende advogado investigado por incitar atentado contra Lula"
     },
     {
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Covid-19: nova variante já se espalhou para todas as regiões do Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "GDF cria estatal para administrar reestruturação do BRB"
     }
 ];
