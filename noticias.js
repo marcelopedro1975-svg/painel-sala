@@ -41,10 +41,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Milhares de cariocas sofrem quinto dia de calor extremo sem energia"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS"
     },
     {
@@ -78,5 +74,9 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Covid-19: nova variante já se espalhou para todas as regiões do Brasil"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "GDF cria estatal para administrar reestruturação do BRB"
     }
 ];
