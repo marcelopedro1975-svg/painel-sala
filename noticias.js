@@ -1,82 +1,82 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Pesquisadores brasileiros propõem reconhecimento da ciência indígena"
+        titulo: "Anvisa aprova registro de insulina de aplicação semanal"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Códigos Negros busca arte que use IA para reverter imaginário racista"
+        titulo: "Mercado eleva previsão de inflação e reduz a de crescimento econômico"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença"
+        titulo: "Cubanos tentam manter rotina após ataque do Estados Unidos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP"
+        titulo: "Manifestantes em São Paulo condenam ataques dos EUA a Cuba"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Atleta brasileira retorna ao país após mais de um ano presa na Rússia"
+        titulo: "Moraes nega redução de pena ao ex-deputado Daniel Silveira"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março"
+        titulo: "Trump diz que Cuba é ameaça e promete devastação caso haja retaliação"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Economia Circular vai integrar currículos da Educação Profissional"
+        titulo: "Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos"
+        titulo: "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "EBC esclarece atuação na cobertura da posse"
+        titulo: "Destaque de CBS aumenta mesmo com adiamento de reforma tributária"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade"
+        titulo: "Fachin propõe mudar regimento para conter guerra de liminares no STF"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS"
+        titulo: "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "PF prende advogado investigado por incitar atentado contra Lula"
+        titulo: "Inmet: aviso de grande perigo para calor permanece em 10 estados e DF"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes"
+        titulo: "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR"
+        titulo: "Líderes mundiais condenam ataques dos EUA contra Cuba"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres"
+        titulo: "Cuba reagirá com força, mas evitará escalada militar, diz Díaz-Canel"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027"
+        titulo: "Brasil condena ataques dos EUA a Cuba: “flagrante violação”"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Síndrome Respiratória Aguda Grave mantém aumento no país"
+        titulo: "Rússia e Irã condenam ataques dos Estados Unidos a Cuba"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Nigéria: tumulto mata 19 após boato sobre distribuição de comida"
+        titulo: "Trump diz que EUA atacaram alvos militares em Cuba"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Covid-19: nova variante já se espalhou para todas as regiões do Brasil"
+        titulo: "Retrospectiva: Palmeiras sobressai na temporada e seleção decepciona"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "GDF cria estatal para administrar reestruturação do BRB"
+        titulo: "Período de viagens e El Niño exigem cuidado extra no combate à dengue"
     }
 ];
