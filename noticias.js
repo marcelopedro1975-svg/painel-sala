@@ -1,6 +1,14 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Retrospectiva: 2026, o ano dourado do Brasil na Olimpíada de Inverno"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades"
     },
     {
@@ -45,10 +53,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Réveillon em Copacabana terá show de drones e 12 minutos de fogos"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba"
     },
     {
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Cubanos tentam manter rotina após ataque dos Estados Unidos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Manifestantes em São Paulo condenam ataques dos EUA a Cuba"
     }
 ];
