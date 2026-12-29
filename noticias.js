@@ -1,6 +1,66 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Jovens que completam 18 anos em 2027 devem fazer o alistamento militar"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Gabaritos da reaplicação do Enem estão disponíveis; veja como acessar"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "ONU alerta para aumento de ataques contra pessoas LGBTQIA+ no mundo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ministério reforça combate em áreas que levam fumaça a Santarém"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anvisa determina recolhimento de lote de água Indaiá"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Deputada eleita Anielle Franco denuncia ameaça de morte à PF"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Desemprego cai para 5%, menor taxa desde 2012"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Militante do MST conta como está Havana após ataque dos EUA"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Retrospectiva: 2026, o ano dourado do Brasil na Olimpíada de Inverno"
     },
     {
@@ -18,65 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Embaixador apela para países deterem guerra de Trump contra Cuba"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Cubanos fazem ato em Havana contra ataques dos Estados Unidos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Aeroporto Campo de Marte retoma voos comerciais após 90 anos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Oposição quer restringir poder de guerra de Trump após agressão a Cuba"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "São Silvestre antecipa largada por causa do calor; veja novos horários"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anvisa proíbe bioestimulador de colágeno falsificado"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anvisa aprova registro de insulina de aplicação semanal"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mercado eleva previsão de inflação e reduz a de crescimento econômico"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Cubanos tentam manter rotina após ataque dos Estados Unidos"
     }
 ];
