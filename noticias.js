@@ -1,11 +1,59 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Lula telefona para presidente de Cuba e presta solidariedade"
+        titulo: "Calor extremo: Saúde publica orientações para proteger idosos"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)"
+        titulo: "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Corpo de goleiro do Santos é encontrado após acidente em Búzios"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Papa Leão XIV pede diálogo urgente entre EUA e Cuba"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Exposição ao sol exige cuidados para evitar complicações; veja dicas"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Futebol feminino: 2026 foi de novos protagonistas e seleção irregular"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Abono salarial: prazo para saque termina nesta quarta-feira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Receita paga lote da malha fina do Imposto de Renda nesta quarta"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula telefona para presidente de Cuba e presta solidariedade"
     },
     {
         fonte: "Agência Brasil",
@@ -17,14 +65,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Cidade do Rio vive mais um dia sem luz; Light admite falha"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Brasília terá dois pontos facultativos por causa da posse presidencial"
     },
     {
@@ -33,50 +73,10 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Justiça determina que Sabesp normalize fornecimento de água em Taubaté"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro"
     },
     {
         fonte: "Agência Brasil",
         titulo: "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Vorcaro passa mal no presídio e é levado a hospital em Brasília"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Banco do Brasil confirma indicação de Rossano Maranhão à presidência"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Déficit do Governo Central cai 55% em novembro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "São Paulo: termômetros devem marcar 21 °C no início da São Silvestre"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "EBC esclarece Justiça sobre a transmissão da posse presidencial"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Na ONU, potências globais questionam agressão dos EUA contra Cuba"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%"
     }
 ];
