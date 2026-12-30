@@ -5,6 +5,10 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
+        titulo: "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP"
     },
     {
@@ -74,9 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos"
     }
 ];
