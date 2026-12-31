@@ -1,6 +1,74 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Corridas de rua marcam a virada do ano e inspiram metas para 2027"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Parte de Porto Alegre pode passar virada do ano sem água e luz"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "ONS prepara novas medidas para controlar excedente de energia"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Governo anuncia R$ 100 milhões para combate a queimadas no Pará"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Sul do país terá maiores volumes de chuva até 4 de janeiro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Trump impõe tarifa de 15% sobre importações de cobre refinado"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Chuvas no RS causam duas mortes e deixam 16 feridos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Covid-19: crianças e idosos concentram 74% das hospitalizações"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Férias exigem atenção à alimentação de crianças e adolescentes"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Queniano Samwel Nyamai Mailu vence a São Silvestre"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "São Silvestre: Núbia de Oliveira repete 3° lugar dos últimos anos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ano paralímpico brasileiro tem pódio na neve e recordes mundiais"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Corredores amadores temem calor, mas celebram São Silvestre"
     },
     {
@@ -10,73 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "PF prepara esquema de segurança para posse de Lula"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Sancionada lei que cria cota nacional nos streamings"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula anuncia mais 21 nomes para compor ministério; veja lista completa"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes reduz pena de oficiais da PMDF condenados pelo 8 de janeiro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes mantém penas de aliados de Bolsonaro por trama golpista"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Mudança de horário da São Silvestre vai favorecer muito, diz corredora"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "EBC terá programação especial para cobertura da posse e de shows"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil"
     }
 ];
