@@ -1,6 +1,10 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Corredores amadores temem calor, mas celebram São Silvestre"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Lula diz que buscará posto para Marina Silva a nível internacional"
     },
     {
@@ -41,14 +45,6 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Moraes reduz pena de oficiais da PMDF condenados pelo 8 de janeiro"
     },
     {
@@ -78,5 +74,9 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "EBC terá programação especial para cobertura da posse e de shows"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil"
     }
 ];
