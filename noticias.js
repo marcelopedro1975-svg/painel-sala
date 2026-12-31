@@ -1,6 +1,42 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Lula diz que buscará posto para Marina Silva a nível internacional"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "PF prepara esquema de segurança para posse de Lula"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Sancionada lei que cria cota nacional nos streamings"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Lula anuncia mais 21 nomes para compor ministério; veja lista completa"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal"
     },
     {
@@ -37,46 +73,10 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Tempo seco aumenta alertas de baixa umidade e calor no país"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Mudança de horário da São Silvestre vai favorecer muito, diz corredora"
     },
     {
         fonte: "Agência Brasil",
         titulo: "EBC terá programação especial para cobertura da posse e de shows"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "BC abre concurso e adota medida que amplia participação feminina"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lei garante Bolsa Família a trabalhador rural contratado por safra"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Calor extremo: Saúde publica orientações para proteger idosos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Corpo de goleiro do Santos é encontrado após acidente em Búzios"
     }
 ];
