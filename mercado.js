@@ -2,8 +2,8 @@ var MERCADO_BRASIL = [
     {
         nome: "Bitcoin",
         simbolo: "BTC",
-        valor: "US$ 48.442",
-        variacao: "▲ 0,99%"
+        valor: "US$ 50.858",
+        variacao: "▲ 4,28%"
     },
     {
         nome: "Dólar",
@@ -14,14 +14,14 @@ var MERCADO_BRASIL = [
     {
         nome: "IFIX",
         simbolo: "IFIX.SA",
-        valor: "3.623,10",
-        variacao: "▼ 0,44%"
+        valor: "3.625,52",
+        variacao: "▼ 0,37%"
     },
     {
         nome: "Ibovespa",
         simbolo: "^BVSP",
-        valor: "168.098",
-        variacao: "▼ 0,08%"
+        valor: "168.104",
+        variacao: "▼ 0,07%"
     }
 ];
 
