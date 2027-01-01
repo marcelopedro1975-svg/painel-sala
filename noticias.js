@@ -1,11 +1,47 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha"
+        titulo: "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste"
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Porto Alegre decreta situação de emergência após temporal"
+        titulo: "Cartões de crédito terão novas regras a partir de janeiro"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Confira os números sorteados na Mega da Virada"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Salário mínimo de R$ 1.743 passa a valer nesta sexta"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Salário-paternidade pode ser pedido a partir desta sexta; entenda"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Brasileiros 60+ fazem planos para 2027 e muitos outros anos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha"
     },
     {
         fonte: "Agência Brasil",
@@ -14,10 +50,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Corridas de rua marcam a virada do ano e inspiram metas para 2027"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Parte de Porto Alegre pode passar virada do ano sem água e luz"
     },
     {
         fonte: "Agência Brasil",
@@ -30,14 +62,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Governo anuncia R$ 100 milhões para combate a queimadas no Pará"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Sul do país terá maiores volumes de chuva até 4 de janeiro"
     },
     {
         fonte: "Agência Brasil",
@@ -54,29 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Férias exigem atenção à alimentação de crianças e adolescentes"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Queniano Samwel Nyamai Mailu vence a São Silvestre"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "São Silvestre: Núbia de Oliveira repete 3° lugar dos últimos anos"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Ano paralímpico brasileiro tem pódio na neve e recordes mundiais"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Corredores amadores temem calor, mas celebram São Silvestre"
     }
 ];
