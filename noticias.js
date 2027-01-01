@@ -1,6 +1,18 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
+        titulo: "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Porto Alegre decreta situação de emergência após temporal"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Prazo para exigência de biometria em benefícios sociais é ampliado"
+    },
+    {
+        fonte: "Agência Brasil",
         titulo: "Corridas de rua marcam a virada do ano e inspiram metas para 2027"
     },
     {
@@ -30,10 +42,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Trump impõe tarifa de 15% sobre importações de cobre refinado"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Chuvas no RS causam duas mortes e deixam 16 feridos"
     },
     {
         fonte: "Agência Brasil",
@@ -70,13 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Corredores amadores temem calor, mas celebram São Silvestre"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Lula diz que buscará posto para Marina Silva a nível internacional"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA"
     }
 ];
