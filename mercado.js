@@ -2,8 +2,8 @@ var MERCADO_BRASIL = [
     {
         nome: "Bitcoin",
         simbolo: "BTC",
-        valor: "US$ 49.089",
-        variacao: "▲ 1,40%"
+        valor: "US$ 49.390",
+        variacao: "▼ 2,89%"
     },
     {
         nome: "Dólar",
@@ -29,19 +29,19 @@ var MERCADO_EUA = [
     {
         nome: "S&P 500",
         simbolo: "^GSPC",
-        valor: "7.237",
-        variacao: "▼ 1,92%"
+        valor: "7.266",
+        variacao: "▼ 1,53%"
     },
     {
         nome: "Nasdaq",
         simbolo: "^IXIC",
-        valor: "24.360",
-        variacao: "▼ 2,67%"
+        valor: "24.493",
+        variacao: "▼ 2,14%"
     },
     {
         nome: "Dow Jones",
         simbolo: "^DJI",
-        valor: "49.361",
-        variacao: "▼ 1,49%"
+        valor: "49.521",
+        variacao: "▼ 1,17%"
     }
 ];
