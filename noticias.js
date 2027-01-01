@@ -1,7 +1,47 @@
 var NOTICIAS = [
     {
         fonte: "Agência Brasil",
-        titulo: "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste"
+        titulo: "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Paulista reúne milhares com queima de fogos de 16 minutos"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Após alta hospitalar, Vorcaro passa Ano Novo na Papudinha"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Presidente do Santos afirma que contrato de Diógenes será cumprido"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Jogador brasileiro morre na África do Sul após acidente em treino"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Limpeza da orla carioca após Ano Novo é feita em tempo recorde"
+    },
+    {
+        fonte: "Agência Brasil",
+        titulo: "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde"
     },
     {
         fonte: "Agência Brasil",
@@ -13,19 +53,7 @@ var NOTICIAS = [
     },
     {
         fonte: "Agência Brasil",
-        titulo: "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Confira os números sorteados na Mega da Virada"
-    },
-    {
-        fonte: "Agência Brasil",
         titulo: "Salário mínimo de R$ 1.743 passa a valer nesta sexta"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury"
     },
     {
         fonte: "Agência Brasil",
@@ -34,10 +62,6 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Brasileiros 60+ fazem planos para 2027 e muitos outros anos"
     },
     {
         fonte: "Agência Brasil",
@@ -54,29 +78,5 @@ var NOTICIAS = [
     {
         fonte: "Agência Brasil",
         titulo: "ONS prepara novas medidas para controlar excedente de energia"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Trump impõe tarifa de 15% sobre importações de cobre refinado"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "Covid-19: crianças e idosos concentram 74% das hospitalizações"
-    },
-    {
-        fonte: "Agência Brasil",
-        titulo: "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida"
     }
 ];
