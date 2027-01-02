@@ -2,8 +2,8 @@ var MERCADO_BRASIL = [
     {
         nome: "Bitcoin",
         simbolo: "BTC",
-        valor: "US$ 47.168",
-        variacao: "▼ 4,12%"
+        valor: "US$ 46.988",
+        variacao: "▼ 4,37%"
     },
     {
         nome: "Dólar",
